@@ -1,0 +1,14 @@
+fiftyone
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+transformers
+pycolmap
+datasets
+opencv-python
+tqdm
+torch
+torchvision
+Pillow
